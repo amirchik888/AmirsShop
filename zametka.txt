@@ -1,0 +1,29 @@
+Намеренные уязвимости
+hardcoded JWT secret
+слабый ключ
+слишком долгий expiration
+отсутствие issuer/audience validation
+
+
+HTTPS не обязателен
+секрет хранится в коде
+нет rate limiting
+слабая JWT-конфигурация
+
+
+_db.Users.Add(user);
+
+
+
+IDOR
+SQL Injection
+plaintext passwords
+hardcoded JWT secret
+missing rate limiting
+business logic flaw
+XSS
+insecure file upload
+brute force
+business logic flaw
+mass assignment
+broken authorization
