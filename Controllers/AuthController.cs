@@ -26,7 +26,8 @@ public class AuthController : ControllerBase
     {
         // Намеренно нет проверки сложности пароля
         // Намеренно нет проверки существующего username
-
+        user.PasswordHash =
+    BCrypt.Net.BCrypt.HashPassword(user.PasswordHash);
         _db.Users.Add(user);
 
         _db.SaveChanges();
@@ -42,10 +43,18 @@ public class AuthController : ControllerBase
     [HttpPost("login")]
     public IActionResult Login(User request)
     {
-        var user = _db.Users.FirstOrDefault(x =>
-            x.Username == request.Username &&
-            x.PasswordHash == request.PasswordHash);
+    var user = _db.Users.FirstOrDefault(
+    x => x.Username == request.Username);
 
+    if (user == null)
+    return Unauthorized();
+
+if (!BCrypt.Net.BCrypt.Verify(
+        request.PasswordHash,
+        user.PasswordHash))
+{
+    return Unauthorized();
+}
         if (user == null)
         {
             return Unauthorized(new
