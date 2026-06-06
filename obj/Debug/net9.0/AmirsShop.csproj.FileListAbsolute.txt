@@ -6,6 +6,7 @@ C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\AmirsShop.d
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\AmirsShop.runtimeconfig.json
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\AmirsShop.dll
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\AmirsShop.pdb
+C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\BCrypt-Net-Next.dll
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\Humanizer.dll
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
@@ -147,6 +148,7 @@ C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\AmirsShop.A
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\AmirsShop.csproj.CoreCompileInputs.cache
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\AmirsShop.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\AmirsShop.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\AmirsShop.sourcelink.json
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\scopedcss\bundle\AmirsShop.styles.css
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\User\.csProjects\WebApplication2\AmirsShop\obj\Debug\net9.0\staticwebassets.development.json
